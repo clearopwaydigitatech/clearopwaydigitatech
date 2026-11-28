@@ -75,11 +75,9 @@ document.querySelectorAll('.faq-btn').forEach((btn) => {
 // 5. Contact Form & Waitlist Pre-selection (Runs on contact.html)
 const inquiryForm = document.getElementById('inquiry-form');
 if (inquiryForm) {
-  // Replace with your real WhatsApp number (international format without +) and email
   const WHATSAPP_NUMBER = '2347045973114';
   const BUSINESS_EMAIL = 'timothyokuwobi6@gmail.com';
 
-  // Auto-select waitlist if visitor arrived from ?interest=waitlist
   const params = new URLSearchParams(window.location.search);
   if (params.get('interest') === 'waitlist') {
     const serviceSelect = document.getElementById('service-type');
@@ -124,3 +122,48 @@ if (inquiryForm) {
     });
   }
 }
+
+// 6. Live Typing Headline Animation (Runs on index.html)
+const typingEl = document.getElementById('typing-text');
+if (typingEl) {
+  const phrases = [
+    'websites & digital tools',
+    'custom web applications',
+    'retail tracking systems',
+    'Opway Shop software'
+  ];
+
+  let phraseIndex = 0;
+  let charIndex = phrases[0].length;
+  let isDeleting = true;
+
+  function typeLoop() {
+    const currentPhrase = phrases[phraseIndex];
+
+    if (isDeleting) {
+      charIndex--;
+      typingEl.textContent = currentPhrase.substring(0, charIndex);
+
+      if (charIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        setTimeout(typeLoop, 350);
+        return;
+      }
+      setTimeout(typeLoop, 45);
+    } else {
+      charIndex++;
+      typingEl.textContent = currentPhrase.substring(0, charIndex);
+
+      if (charIndex === currentPhrase.length) {
+        isDeleting = true;
+        setTimeout(typeLoop, 1800);
+        return;
+      }
+      setTimeout(typeLoop, 85);
+    }
+  }
+
+  setTimeout(typeLoop, 1800);
+}
+  
