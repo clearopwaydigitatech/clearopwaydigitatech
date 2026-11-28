@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clear Opway Digita Tech | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-emerald-500 text-slate-950 font-black flex items-center justify-center text-base">CO</span>
+        <div>
+          <span class="block text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white">Clear Opway</span>
+          <span class="block text-[11px] uppercase tracking-widest text-slate-500 dark:text-slate-400 -mt-1">Digita Tech</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="index.html" class="text-emerald-600 dark:text-emerald-400 font-semibold">Home</a>
+        <a href="services.html" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition">Services</a>
+        <a href="about.html" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition">About</a>
+        <a href="faq.html" class="hover:text-emerald-600 dark:hover:text-emerald-400 transition">FAQ</a>
+        <button type="button" aria-label="Toggle Theme" class="theme-toggle p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-xs font-semibold flex items-center gap-1.5">
+          <svg class="sun-icon w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          <svg class="moon-icon w-4 h-4 text-slate-700 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+          <span class="theme-label">Light</span>
+        </button>
+        <a href="contact.html" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-4 py-2 rounded-lg transition">Contact</a>
+      </div>
+
+      <!-- Mobile Controls -->
+      <div class="flex md:hidden items-center gap-2">
+        <button type="button" aria-label="Toggle Theme" class="theme-toggle p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900">
+          <svg class="sun-icon w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          <svg class="moon-icon w-5 h-5 text-slate-700 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </button>
+        <button id="menu-btn" type="button" aria-label="Toggle Menu" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-5 py-4 space-y-3 text-sm">
+      <a href="index.html" class="block py-2 text-emerald-600 dark:text-emerald-400 font-semibold">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700 dark:text-slate-300">Services</a>
+      <a href="about.html" class="block py-2 text-slate-700 dark:text-slate-300">About</a>
+      <a href="faq.html" class="block py-2 text-slate-700 dark:text-slate-300">FAQ</a>
+      <a href="contact.html" class="block text-center bg-emerald-500 text-slate-950 font-semibold py-2.5 rounded-lg">Contact Us</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-16 lg:py-20">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/25 text-emerald-700 dark:text-emerald-400 text-xs font-semibold px-3.5 py-1.5 rounded-full mb-5">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          Clear Opway Digita Tech • Software &amp; Web Studio
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900 dark:text-white mb-5">
+          Building practical <span class="text-emerald-600 dark:text-emerald-400">websites &amp; digital tools</span> for growing businesses.
+        </h1>
+        <p class="text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
+          <strong class="text-slate-900 dark:text-slate-200">Clear Opway Digita Tech</strong> builds responsive websites and custom web applications—while engineering our flagship retail product, <strong class="text-slate-900 dark:text-slate-200">Opway Shop</strong>, launching in 2027.
+        </p>
+        <div class="flex flex-wrap gap-3.5">
+          <a href="contact.html?interest=waitlist" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl text-sm transition">
+            Join 2027 Opway Shop Waitlist
+          </a>
+          <a href="services.html" class="border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-semibold px-6 py-3.5 rounded-xl text-sm transition">
+            Explore Our Services
+          </a>
+        </div>
+      </div>
+
+      <!-- Studio Status Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-xl">
+          <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-200 dark:border-slate-800">
+            <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Studio Status</span>
+            <span class="text-[11px] bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 font-semibold px-2.5 py-0.5 rounded-full">
+              Open for Founding Clients
+            </span>
+          </div>
+          <div class="space-y-4">
+            <div class="bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-4">
+              <p class="text-xs uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-semibold">What We Offer</p>
+              <p class="text-base font-bold mt-1">Websites &amp; Custom Web Apps</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">We have not launched client projects yet and are ready to build for our founding clients.</p>
+            </div>
+            <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4">
+              <p class="text-xs font-semibold text-amber-700 dark:text-amber-400">Upcoming Flagship Product</p>
+              <p class="text-sm font-bold mt-1">Opway Shop — Launching 2027</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Stock, daily sales, and customer debt tracking for shops and market traders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Upcoming Product Highlight -->
+  <section class="border-t border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
+      <span class="inline-block bg-amber-500/15 text-amber-700 dark:text-amber-400 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+        Upcoming Launch • 2027
+      </span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold mt-3 mb-3">Opway Shop: Built for Everyday Retail</h2>
+      <p class="text-slate-600 dark:text-slate-400 max-w-2xl mb-8">
+        Currently in active development for release next year (2027), Opway Shop helps shop owners and traders replace paper notebooks with simple digital records.
+      </p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6">
+          <h3 class="text-lg font-bold mb-2">Daily Sales Tracking</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Record cash, transfer, and POS transactions quickly with clear closing totals.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6">
+          <h3 class="text-lg font-bold mb-2">Stock &amp; Low-Item Alerts</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Know what is left on your shelves and get warned before fast-selling items run out.</p>
+        </div>
+        <div class="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6">
+          <h3 class="text-lg font-bold mb-2">Customer Debt Ledger</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400">Track credit sales, part payments, and remaining balances clearly per customer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-600 dark:text-slate-400">
+      <div><strong class="text-slate-900 dark:text-white">Clear Opway Digita Tech</strong> &bull; &copy; <span id="year">2026</span></div>
+      <div class="flex flex-wrap gap-6">
+        <a href="index.html" class="hover:text-emerald-500">Home</a>
+        <a href="services.html" class="hover:text-emerald-500">Services</a>
+        <a href="about.html" class="hover:text-emerald-500">About</a>
+        <a href="faq.html" class="hover:text-emerald-500">FAQ</a>
+        <a href="contact.html" class="hover:text-emerald-500">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
